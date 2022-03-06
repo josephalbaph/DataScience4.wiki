@@ -252,3 +252,34 @@ But when the data is in categories (such as Country or Favorite Movie), we shoul
 
 ![image](https://user-images.githubusercontent.com/65155038/156910907-479275ee-b28e-433f-a4f1-96b9d33cdcae.png)
 
+## Pie Chart
+### What is Pie Chart? 
+- A pie chart (or a circle chart) is a circular statistical graphic, which is divided into slices(wedges) to illustrate numerical proportion. 
+
+- Imagine a pizza where different slices contain different toppings. Bigger the slice, larger the amount of that topping is present.
+
+![image](https://user-images.githubusercontent.com/65155038/156910937-2f0f06f1-33d2-46a9-8da1-927c81cdbacb.png)
+
+### Parameters of a pie chart:
+- x: The wedge sizes.
+- labels: A sequence of strings providing the labels for each wedge.
+- Colors: A sequence of colors through which the pie chart will cycle. If None, will use the colors in the currently active cycle.
+- Autopct: string, used to label the wedges with their numeric value. The label will be placed inside the wedge. The format string will be fmt%pct.
+
+We can also pass in arguments to customize our Pie chart to show shadow, explode a part of it, tilt it at an angle or do lot more exciting things!
+
+__Don’t get overwhelmed with the terms being used, it’ll be all clear in the below section.__
+
+### Creating a Pie Chart
+
+Pie chart can be made using the method pie().
+
+![image](https://user-images.githubusercontent.com/65155038/156910963-f8806ef5-9797-40ae-9ba8-86b25015e06d.png)
+
+### Applications of Pie Charts 
+- A pie chart is best used when trying to work out the composition of something. If you have categorical data then using a pie chart would work really well as each slice can represent a different category. A good example of a pie chart can be seen below.
+
+![image](https://user-images.githubusercontent.com/65155038/156910987-da4b7601-885e-427f-ad29-2c2ab2ca7cd2.png)
+
+- Another good use for a pie chart would be to compare areas of growth within a business such as turnover, profit and exposure.
+- Try creating a pie chart to see how much money you spend in different areas
