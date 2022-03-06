@@ -151,3 +151,49 @@ Using a line chart one can see the pattern of any dependent variable over time l
 Let's look at an example of the graphical representation of Netflix Paid Subscriber Count growth from 2012 to 2018:
 
 ![image](https://user-images.githubusercontent.com/65155038/156910599-5deb076e-9d4f-4f3c-88e4-0eeaee36de67.png)
+
+## Histogram
+### What is Histogram? 
+
+A histogram is a graphical display of data using bars(rectangles) of different heights.
+
+#### Parts of a Histogram:
+- __The title__: The title describes the information included in the histogram.
+- __X-axis__: The X-axis are intervals that show the scale of values which the measurements fall under. These intervals are also called bins.
+- __Y-axis__: The Y-axis shows the number of times that the values occurred(frequency) for each interval on the X-axis.
+- __The bars__: The height of the bar shows the number of times that the values occurred within the interval, while the width of the bar shows the interval that is covered.
+### Example: Height of Orange Trees
+- You measure the height of every tree in the orchard in centimeters (cm)
+- The heights vary from 100 cm to 340 cm
+- You decide to put the results into groups of 50 cm:
+   - The 100 to just below 150 cm range,
+   - The 150 to just below 200 cm range, Etc…
+- So a tree that is 260 cm tall is added to the "250-300" range.
+
+![image](https://user-images.githubusercontent.com/65155038/156910688-6c74816b-bda0-4539-8827-3a651fad75b0.png)
+
+- And here is the result: 
+
+![image](https://user-images.githubusercontent.com/65155038/156910712-83261ad2-6187-4a41-804d-bbe855c4731c.png)
+
+- You can see (for example) that there are 30 trees from 150 cm to just below 200 cm tall. You just created a histogram!
+- Source: https://www.mathsisfun.com/data/histograms.html
+### Creating a Histogram 
+
+Matplotlib can be used to create histograms using the hist() method. 
+
+Parameters:
+- x(n,) : this takes either a single array or a sequence of arrays which are not required to be of the same length.
+- bins : intervals of any quantity
+
+If the bins are: 
+
+[1, 2, 3, 4]
+
+then the first bin is [1, 2) (including 1, but excluding 2) and the second [2, 3). The last bin, however, is [3, 4], which includes 4.
+
+![image](https://user-images.githubusercontent.com/65155038/156910740-8bfd036b-e790-4893-94d3-3e64459280a2.png)
+
+## Applications of Histogram 
+- Histograms are a very common type of plots when we are looking at data like height and weight, stock prices, waiting time for a customer, etc -which are continuous in nature.
+- Histograms are good for showing general distributional features of dataset variables. You can see roughly where the peaks of the distribution are, whether the distribution is skewed or symmetric, and if there are any outliers.
