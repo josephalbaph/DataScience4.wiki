@@ -125,3 +125,63 @@ There are plenty of other options. You can try the following:
 ![image](https://user-images.githubusercontent.com/65155038/156911321-cabe133b-1dfd-4de1-896a-76cd49ed8e76.png)
 
 These single-character color codes reflect the standard abbreviations in the RGB (Red/Green/Blue) and CMYK (Cyan/Magenta/Yellow/blacK) color systems, commonly used for digital color graphics.
+
+# Changing Plot Size
+- You may feel that the output images are not of appropriate size and might prefer to enlarge or sometimes downsize them. 
+
+- In such a case, the size of the figure that contains the graph can be changed with the figsize argument as follows:
+
+```
+plt.figure(figsize=(new_width_pixels, new_height_pixels))
+```
+
+Let's look at this example:
+
+![image](https://user-images.githubusercontent.com/65155038/156911412-f97fdaaa-e96c-4b34-b55f-d0559b04cd48.png)
+
+# Multiple Plots
+## Multiple Plots in 1 Figure
+- We can make multiple graphics in one figure. This goes very well for comparing charts or for sharing data from several types of charts easily with a single image.
+
+- The .subplot() method is used to add multiple plots in one figure. It takes three arguments:
+   - nrows: number of rows in the figure
+   - ncols: number of columns in the figure
+   - index: index of the plot
+
+- Let's see how variables are plotted with different row and column configurations in the figures.
+
+- The function subplot creates a figure and a set of subplots. It is a wrapper function to make it convenient to create common layouts of subplots, including the enclosing figure object, in a single call.
+
+- You can even give a Title to your subplots using the suptitle method! No, the 'p' is not a typing mistake.
+
+- The subplot function returns a figure and an Axes object or an array of Axes objects.
+
+## Changing Plot Size
+
+If we call the subplot function without any parameters - like we do in the following example - a Figure object and one Axes object will be returned:
+
+![image](https://user-images.githubusercontent.com/65155038/156911463-5f7641da-2f98-4e18-a49b-65e4692acff4.png)
+
+## 1 row and 2 columns - Method 1##
+
+![image](https://user-images.githubusercontent.com/65155038/156911477-2495e315-c78d-4a92-8d9d-349ca8ca4a7c.png)
+
+## 1 row and 2 columns - Method 2##
+
+![image](https://user-images.githubusercontent.com/65155038/156911485-5455f82c-50a7-419c-870d-d999ddc283f4.png)
+
+## Overlapping Values
+- PS. Aren't those overlapping axis values annoying? Matplotlib has a solution for that too. 
+
+- Simply put sharey=True inside the subplot function. The two subplots will share the y axis values then. 
+
+- Try it out!
+## 2 rows and 1 column
+​
+![image](https://user-images.githubusercontent.com/65155038/156911526-272906a8-9945-4c1e-90b6-5a3e1d9587d5.png)
+
+## 2 rows and 2 columns
+
+Think of this as a 2X2 grid. You can access the different positions of the axis and plot your graphs there as follows:
+
+![image](https://user-images.githubusercontent.com/65155038/156911536-95eaa73f-b805-44ad-992e-a49f55c03551.png)
