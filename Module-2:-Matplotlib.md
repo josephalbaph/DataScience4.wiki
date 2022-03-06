@@ -123,3 +123,31 @@ If you want to prevent this from being included as a cell output, use plt.show()
 - Scatter plots can also show if there are any unexpected gaps in the data and if there are any outlier points. (Look at the 2 points away from rest of the data in the scatter plot. Those are outliers.)
 - This can be useful if we want to segment the data into different parts, like categorising users into different groups.
 
+## Line Plot
+### What is Line Plot?
+
+A line chart is used to represent data over a continuous time span. It is generally used to show trend of a variable over time. Data values are plotted as points that are connected using line segments.
+
+### Creating a Line Plot (with 2 arguments)
+- In Matplotlib we can create a line chart by calling the plot method.
+- plot() is a versatile command, and can take an arbitrary number of arguments.
+
+![image](https://user-images.githubusercontent.com/65155038/156910554-67cd8a5f-9546-4e1f-9ebd-258e7acef74d.png)
+
+Because it is a line chart, matplotlib automatically draws a line to connect each pair of consecutive points that represent coordinates on the graph.
+
+### Creating a Line Plot (with a single argument)
+- We can make a graph with a simple line of code as mentioned in the image:
+​
+![image](https://user-images.githubusercontent.com/65155038/156910570-5566b36e-981a-443d-a4c5-6b46bdd9af5c.png)
+
+- You may be wondering why the x-axis ranges from 0-3 and the y-axis from 1-4.
+- If you provide a list of n elements to the .plot() function, matplotlib will assume it is a sequence of  y  values, and automatically generates the  x  values for you as a range of n elements starting from 0. 
+- Since python ranges start with 0, the default list x  has the same length as  y . Hence the  x  data will be [0,1,2,3]. (Length same as y( 4) but starts from 0 instead)
+### Applications of Line Plot
+
+Using a line chart one can see the pattern of any dependent variable over time like share price, weather recordings (like temperature, precipitation or humidity), etc. 
+
+Let's look at an example of the graphical representation of Netflix Paid Subscriber Count growth from 2012 to 2018:
+
+![image](https://user-images.githubusercontent.com/65155038/156910599-5deb076e-9d4f-4f3c-88e4-0eeaee36de67.png)
