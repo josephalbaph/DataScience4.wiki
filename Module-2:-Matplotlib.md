@@ -46,3 +46,39 @@ Matplotlib’s charts are made up of two main components:
 PS. Unlike the plural of axis, axes in Matplotlib is actually the whole rectangular box containing the axis lines, ticks and labels. 
 
 ![image](https://user-images.githubusercontent.com/65155038/156908834-61f3007d-29a0-46e8-bd47-48aa8fbfff4d.png)
+
+# Setting Things Up
+## Learning Objectives
+- Importing Libraries
+- About the Dataset 
+- Loading the dataset
+## Importing libraries
+
+All Python capabilities are not loaded to our working environment by default (even they are already installed in your system). So, we import each and every library that we want to use.
+
+We’ll import numpy, pandas and matplotlib with their respective aliases: np, pd and plt.
+
+![image](https://user-images.githubusercontent.com/65155038/156909889-0dab213a-ac0d-4655-aaee-056406fb8061.png)
+
+## About the Dataset 
+
+__Dataset Name__: Standard Metropolitan Dataset
+
+__Dataset Description:__
+- It contains data of 99 standard metropolitan areas in the US i.e 99 row entries.
+- The dataset provides information on 11 variables for each area for the period 1976-1977.
+- The areas have been divided into 4 geographic regions: 1=North-East, 2=North-Central, 3=South, 4=West. 
+- The variables provided are listed in the table below:
+
+![image](https://user-images.githubusercontent.com/65155038/156909913-8b6ef541-e5cd-4b22-8815-3e4c7503edaa.png)
+
+## Objective
+
+The problem objective is to find the crime rate of each area.
+
+## Loading the dataset
+
+For loading the dataset, we’ll use the Pandas __read_csv__ method.
+
+![image](https://user-images.githubusercontent.com/65155038/156909935-7e75384e-a828-4e43-9366-ae8985ea432e.png)
+
