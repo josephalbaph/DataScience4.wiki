@@ -194,6 +194,61 @@ then the first bin is [1, 2) (including 1, but excluding 2) and the second [2, 3
 
 ![image](https://user-images.githubusercontent.com/65155038/156910740-8bfd036b-e790-4893-94d3-3e64459280a2.png)
 
-## Applications of Histogram 
+### Applications of Histogram 
 - Histograms are a very common type of plots when we are looking at data like height and weight, stock prices, waiting time for a customer, etc -which are continuous in nature.
 - Histograms are good for showing general distributional features of dataset variables. You can see roughly where the peaks of the distribution are, whether the distribution is skewed or symmetric, and if there are any outliers.
+
+## Bar Plot
+### What is Bar Plot?
+
+Bar charts are one of the most common types of graphs and are used to show data associated with the categorical variables.
+
+Let's see some ways to display a bar graph with matplotlib:
+
+![image](https://user-images.githubusercontent.com/65155038/156910809-782f5982-d580-4457-b81a-87a8b3d919b2.png)
+
+### Creating a Vertical Bar Plot
+
+Pyplot provides a bar() method to make bar graphs which take the following arguments: categorical variables, their values and color (if you want to specify any). 
+
+![image](https://user-images.githubusercontent.com/65155038/156910821-bca97b6d-b40b-4085-aca3-fbf67ce6589d.png)
+
+### Creating a Horizontal Bar Plot
+
+It’s also really simple to make a horizontal bar-chart using the plot.barh() method.
+
+![image](https://user-images.githubusercontent.com/65155038/156910833-5a03e7e9-5bcb-46c9-a4dc-b5a60e7c1dab.png)
+
+### Bar Charts with multiple quantities
+
+When comparing several quantities and when changing one variable, we might want a bar chart where we have bars of one color for one quantity value.
+
+We can plot multiple bar charts by playing with the thickness and the positions of the bars.
+
+![image](https://user-images.githubusercontent.com/65155038/156910855-3ac0f40f-5b5b-4569-b765-c0ed0d700231.png)
+
+### Stacked Bar Charts 
+
+The stacked bar chart stacks bars that represent different groups on top of each other. The height of the resulting bar shows the combined result of the groups.
+
+![image](https://user-images.githubusercontent.com/65155038/156910874-9547094c-d0d0-499f-b966-9974196b7c9d.png)
+
+### Applications of Bar Charts 
+
+Bar graphs are used to match things between different groups or to trace changes over time. Look at the bar chart below representing the most in-demand tech skills for data engineers.
+
+![image](https://user-images.githubusercontent.com/65155038/156910886-56d64f08-fe81-4b19-99cf-cd8bcd94170c.png)
+
+Source: https://www.experfy.com/blog/most-in-demand-tech-skills-for-data-engineers-58f4c1ca25ab/
+
+### Bar Chart vs Histogram
+
+Histograms are a great way to show results of continuous data, such as:
+- weight
+- height
+- how much time etc.
+
+But when the data is in categories (such as Country or Favorite Movie), we should use a Bar Chart. Have a look at the next part descripting the difference between histogram and bar chart:
+
+![image](https://user-images.githubusercontent.com/65155038/156910907-479275ee-b28e-433f-a4f1-96b9d33cdcae.png)
+
