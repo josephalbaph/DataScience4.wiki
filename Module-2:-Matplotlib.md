@@ -82,3 +82,44 @@ For loading the dataset, we’ll use the Pandas __read_csv__ method.
 
 ![image](https://user-images.githubusercontent.com/65155038/156909935-7e75384e-a828-4e43-9366-ae8985ea432e.png)
 
+# Basic Plots
+- The terms Plot, Chart and Graph partly overlap, they are used somewhat loosely, and in that overlap there isn't really any significant difference that you need to know right now.
+ 
+- Therefore, there’s no need to be confused if you find Bar Plot, Bar Graph and Bar Chart being used interchangeably at places.
+
+- Let’s have a look at the commonly used plots in Matplotlib now.
+
+## Scatter Plot
+### What is Scatter Plot?
+- A scatter plot (aka scatter chart, scatter graph) uses dots to represent values for different numeric variables.
+- The position of each dot on the horizontal and vertical axis indicates values for an individual data point.
+- Scatter plots are used to observe relationships between variables.
+
+![image](https://user-images.githubusercontent.com/65155038/156910014-d4c73043-8a78-432f-827f-55516d7f8231.png)
+
+### Creating a Scatter Plot
+
+To create a scatter plot in Matplotlib we can use the .scatter() method:
+
+![image](https://user-images.githubusercontent.com/65155038/156910034-5bc367eb-4167-45f0-ad65-3f65fc5d876b.png)
+
+### Is plt.show( ) always required?
+
+You might’ve observed the line plt.show( ) after the plt.scatter( ). Is it necessary to use?
+- If Matplotlib is used in a terminal, scripts or specialized IDEs such as Spyder, Pycharm or VS Code, plt.show() is a must.
+- If Matplotlib is used in a IPython shell or a notebook as Jupyter Notebook or Colab Notebook, plt.show() is usually unnecessary.
+
+The plt.show() command does a lot under the hood, as it must interact with your system's interactive graphical backend. The details of this operation can vary greatly from system to system and even installation to installation, but matplotlib does its best to hide all these details from you.
+
+In the following cell we are executing the same script as above, removing the plt.show() instruction:
+
+![image](https://user-images.githubusercontent.com/65155038/156910066-309dc407-9726-40a5-b731-82b9510113a4.png)
+
+If you want to prevent this from being included as a cell output, use plt.show() at the end of each plotting instruction.
+
+### Applications of Scatter Plot
+- A scatter plot can be useful for identifying other patterns in data.
+- We can divide data points into groups based on how closely sets of points cluster together.
+- Scatter plots can also show if there are any unexpected gaps in the data and if there are any outlier points. (Look at the 2 points away from rest of the data in the scatter plot. Those are outliers.)
+- This can be useful if we want to segment the data into different parts, like categorising users into different groups.
+
